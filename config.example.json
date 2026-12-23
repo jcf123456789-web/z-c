@@ -1,0 +1,12 @@
+{
+  "user_id": "YOUR_USER_ID_HERE",
+  "bot_key": "YOUR_BOT_KEY_HERE",
+  "username": "[Bot] GenNet",
+  "server": "bot",
+  "mode": "1v1",
+  "room": "",
+  "weights": "",
+  "greedy": false,
+  "once": false,
+  "requeue_delay": 3.0
+}

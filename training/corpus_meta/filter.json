@@ -1,0 +1,179 @@
+{
+  "n": 831341,
+  "counts": {
+    "candidate": 462164,
+    "illegal_-4": 112560,
+    "verified": 348356,
+    "no_view": 83018,
+    "human_raw": 196091,
+    "human_recent": 191506,
+    "human_standard": 185701,
+    "C": 111180,
+    "C_ticks": 37075992,
+    "C_wins": 79956,
+    "capture": 201820,
+    "ticks": 89489841,
+    "accepted": 265338,
+    "A": 160699,
+    "A_ticks": 55219504,
+    "A_wins": 160699,
+    "B": 35950,
+    "B_ticks": 13161590,
+    "B_wins": 0,
+    "resign": 63518,
+    "stars": 229028,
+    "length": 14231,
+    "variant": 5357,
+    "ambiguous": 1167,
+    "illegal_-5": 81,
+    "decode_error": 3527,
+    "size": 195,
+    "version": 116266,
+    "held_out": 367,
+    "terrain": 205,
+    "identity": 1
+  },
+  "versions": {
+    "11": 149487,
+    "12": 8091,
+    "13": 42383,
+    "19": 91496,
+    "14": 30005,
+    "18": 20099,
+    "15": 77066,
+    "16": 17736,
+    "10": 98195,
+    "null": 3507,
+    "8": 175622,
+    "2": 9020,
+    "7": 46788,
+    "5": 50214,
+    "6": 3420,
+    "4": 5880,
+    "3": 944,
+    "9": 1388
+  },
+  "excluded_bots": [
+    [
+      "zzd_bot release",
+      17956
+    ],
+    [
+      "zzd_bot EK",
+      3927
+    ],
+    [
+      "Average Joe",
+      2272
+    ],
+    [
+      "Botado",
+      840
+    ],
+    [
+      "zero v3",
+      838
+    ],
+    [
+      "human.EXE",
+      283
+    ],
+    [
+      "ResBot",
+      248
+    ],
+    [
+      "tzc_bot release",
+      122
+    ],
+    [
+      "zzd-bot_reIease",
+      70
+    ],
+    [
+      "WhatABot",
+      58
+    ],
+    [
+      "vasi_bot_release",
+      42
+    ],
+    [
+      "[Bot] zzd_bot 2",
+      24
+    ],
+    [
+      "[Bot] 123",
+      18
+    ],
+    [
+      "bot of skc",
+      18
+    ],
+    [
+      "[Bot ][Bot]",
+      10
+    ],
+    [
+      "[bot] Exe.human",
+      9
+    ],
+    [
+      "megabot5000",
+      7
+    ],
+    [
+      "zerov3",
+      7
+    ],
+    [
+      "ThaboTime",
+      6
+    ],
+    [
+      "Bombot-test",
+      6
+    ],
+    [
+      "zzd_bot reIease",
+      6
+    ],
+    [
+      "spq_bot release",
+      6
+    ],
+    [
+      "offensive (bot)",
+      6
+    ],
+    [
+      "AutoRandomWalkBot",
+      5
+    ],
+    [
+      "[Bot]paulzrm_bot",
+      5
+    ],
+    [
+      "detour_bot",
+      4
+    ],
+    [
+      "zzd233_bot",
+      2
+    ],
+    [
+      "[bot]Stelia",
+      2
+    ],
+    [
+      "Robot",
+      1
+    ],
+    [
+      "[bot]MeltedBot",
+      1
+    ]
+  ],
+  "seconds": 517.37
+}

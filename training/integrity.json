@@ -1,0 +1,63 @@
+{
+  "unique": 265338,
+  "stats": {
+    "train": {
+      "games": 261338,
+      "version_15": 39114,
+      "ticks": 87832404,
+      "B_views": 35225,
+      "B_moves": 11420515,
+      "views": 302957,
+      "view_ticks": 103436186,
+      "moves": 92722196,
+      "A_views": 158552,
+      "A_moves": 48071459,
+      "version_8": 65725,
+      "version_11": 55458,
+      "C_views": 109180,
+      "C_moves": 33230222,
+      "version_10": 30103,
+      "version_13": 16645,
+      "version_14": 11427,
+      "version_12": 3385,
+      "version_9": 140,
+      "version_19": 22781,
+      "version_18": 8180,
+      "version_16": 8380
+    },
+    "val": {
+      "games": 2000,
+      "version_19": 1010,
+      "ticks": 829410,
+      "A_views": 1075,
+      "A_moves": 385223,
+      "views": 2429,
+      "view_ticks": 1004929,
+      "moves": 920464,
+      "version_18": 513,
+      "C_views": 1000,
+      "C_moves": 415091,
+      "version_16": 477,
+      "B_views": 354,
+      "B_moves": 120150
+    },
+    "test": {
+      "games": 2000,
+      "version_19": 1008,
+      "ticks": 828027,
+      "B_views": 371,
+      "B_moves": 130962,
+      "views": 2443,
+      "view_ticks": 1015971,
+      "moves": 931030,
+      "A_views": 1072,
+      "A_moves": 374955,
+      "version_16": 472,
+      "version_18": 520,
+      "C_views": 1000,
+      "C_moves": 425113
+    }
+  },
+  "blocked_overlap": 0,
+  "ok": true
+}

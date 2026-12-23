@@ -1,0 +1,62 @@
+{
+  "duplicates": 0,
+  "holdout_per_pool": 1000,
+  "splits": {
+    "train": {
+      "games": 261338,
+      "high": 152158,
+      "capture": 198847,
+      "ticks": 87832404,
+      "B": 35225,
+      "B_ticks": 12883281,
+      "B_wins": 0,
+      "A": 158552,
+      "A_ticks": 54377425,
+      "A_wins": 158552,
+      "bot": 109180,
+      "C": 109180,
+      "C_ticks": 36175480,
+      "C_wins": 78764,
+      "resign": 62491
+    },
+    "val": {
+      "games": 2000,
+      "high": 1000,
+      "capture": 1488,
+      "ticks": 829410,
+      "A": 1075,
+      "A_ticks": 426418,
+      "A_wins": 1075,
+      "resign": 512,
+      "bot": 1000,
+      "C": 1000,
+      "C_ticks": 444653,
+      "C_wins": 607,
+      "B": 354,
+      "B_ticks": 133858,
+      "B_wins": 0
+    },
+    "test": {
+      "games": 2000,
+      "high": 1000,
+      "capture": 1485,
+      "ticks": 828027,
+      "B": 371,
+      "B_ticks": 144451,
+      "B_wins": 0,
+      "A": 1072,
+      "A_ticks": 415661,
+      "A_wins": 1072,
+      "resign": 515,
+      "bot": 1000,
+      "C": 1000,
+      "C_ticks": 455859,
+      "C_wins": 585
+    }
+  },
+  "bytes": 510794052,
+  "sha256": {
+    "data.bin": "9862a3bb593f5ab525f3f6266e8cc091ee0f80082382afe0d02fb471ab160b70",
+    "index.tsv": "8f22b10187519c70b845a1f02e93a69d6dafa30170d428e61f7636d8b269f243"
+  }
+}
